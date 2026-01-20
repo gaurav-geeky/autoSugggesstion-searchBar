@@ -1,0 +1,42 @@
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
+
+#content {
+  height: 100vh;
+  background-color: rgb(213, 213, 213);
+}
+
+.heading {
+  color: rgb(99, 99, 99); 
+  padding-top: 50px;
+}
+
+.search-input {
+  width: 500px;
+  padding: 3px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.results-container {
+  width: 500px;
+  margin: auto;
+  border: 1px solid black;
+  padding: 5px;
+  text-align: left;
+  max-height: 500px;
+  overflow-y: scroll;
+  background-color: rgb(231, 238, 255);
+}
+
+.each-result {
+  display: block;
+  padding: 5px;
+}
+
+.each-result:hover {
+  background-color: beige;
+  cursor: pointer;
+}
